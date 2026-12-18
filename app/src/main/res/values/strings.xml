@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Змейка</string>
+    <string name="score">Счёт: %1$d</string>
+    <string name="swipe">Меняй направление свайпами</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="win">ПОБЕДА</string>
+    <string name="again">Коснись поля, чтобы начать заново</string>
+</resources>
